@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" role="img" aria-labelledby="t d">
+  <title id="t">One athlete, many races</title>
+  <desc id="d">Illustration of a race route crossing topographic contour lines, passing markers labelled road, trail and hybrid before reaching a finish line.</desc>
+  <rect width="600" height="440" fill="#145743"/>
+  <g fill="none" stroke="#F7F6F2" stroke-opacity="0.13" stroke-width="1.5">
+    <path d="M-20 360 C 80 330 140 380 240 350 S 420 300 620 330"/>
+    <path d="M-20 320 C 90 290 150 340 250 312 S 430 262 620 292"/>
+    <path d="M-20 280 C 100 252 160 298 262 272 S 440 226 620 254"/>
+    <path d="M-20 240 C 110 214 170 256 272 234 S 450 190 620 216"/>
+    <path d="M-20 200 C 120 176 180 214 282 196 S 460 154 620 178"/>
+    <path d="M-20 160 C 130 138 190 172 292 158 S 470 118 620 140"/>
+    <path d="M-20 120 C 140 100 200 130 302 120 S 480 82 620 102"/>
+    <path d="M-20 80 C 150 62 210 88 312 82 S 490 46 620 64"/>
+    <path d="M-20 40 C 160 24 220 46 322 44 S 500 10 620 26"/>
+  </g>
+  <ellipse cx="420" cy="150" rx="70" ry="38" fill="none" stroke="#F7F6F2" stroke-opacity="0.13" stroke-width="1.5"/>
+  <ellipse cx="420" cy="150" rx="40" ry="20" fill="none" stroke="#F7F6F2" stroke-opacity="0.13" stroke-width="1.5"/>
+  <path d="M60 370 C 130 360 150 300 200 290 S 260 250 300 230 S 380 210 420 170 S 500 110 540 80"
+        fill="none" stroke="#F7F6F2" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 14"/>
+  <path d="M60 370 C 130 360 150 300 200 290 S 260 250 300 230 S 380 210 420 170 S 500 110 540 80"
+        fill="none" stroke="#F7F6F2" stroke-width="2.5" stroke-linecap="round"/>
+  <g font-family="Barlow Semi Condensed, Arial Narrow, sans-serif" font-weight="600" font-size="17" letter-spacing="1.6" fill="#F7F6F2">
+    <circle cx="60" cy="370" r="9" fill="#F7F6F2"/>
+    <circle cx="200" cy="290" r="9" fill="#145743" stroke="#F7F6F2" stroke-width="3"/>
+    <text x="216" y="315">ROAD</text>
+    <circle cx="300" cy="230" r="9" fill="#145743" stroke="#F7F6F2" stroke-width="3"/>
+    <text x="316" y="256">TRAIL</text>
+    <circle cx="420" cy="170" r="9" fill="#145743" stroke="#F7F6F2" stroke-width="3"/>
+    <text x="436" y="196">HYBRID</text>
+    <rect x="532" y="56" width="4" height="40" fill="#F7F6F2"/>
+    <rect x="536" y="56" width="28" height="18" fill="#F7F6F2"/>
+    <text x="458" y="72">FINISH</text>
+  </g>
+</svg>
